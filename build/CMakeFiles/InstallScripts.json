@@ -1,8 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"D:/Projects/ptp-study/cmake-project/build/cmake_install.cmake",
-		"D:/Projects/ptp-study/cmake-project/build/src/cmake_install.cmake"
-	],
-	"Parallel" : false
-}
