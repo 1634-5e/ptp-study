@@ -1,0 +1,6 @@
+D:/Projects/ptp-study/cmake-project/build/CMakeFiles/INSTALL.dir
+D:/Projects/ptp-study/cmake-project/build/CMakeFiles/ALL_BUILD.dir
+D:/Projects/ptp-study/cmake-project/build/CMakeFiles/ZERO_CHECK.dir
+D:/Projects/ptp-study/cmake-project/build/src/CMakeFiles/SIB9ToPTPConverter.dir
+D:/Projects/ptp-study/cmake-project/build/src/CMakeFiles/SIB9ToPTPConverter_lib.dir
+D:/Projects/ptp-study/cmake-project/build/src/CMakeFiles/INSTALL.dir
